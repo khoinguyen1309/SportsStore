@@ -1,0 +1,44 @@
+D:\0306231410\SportsStore\SportsStore\SportsStore.Domain\bin\Debug\net8.0\SportsStore.Domain.deps.json
+D:\0306231410\SportsStore\SportsStore\SportsStore.Domain\bin\Debug\net8.0\SportsStore.Domain.dll
+D:\0306231410\SportsStore\SportsStore\SportsStore.Domain\bin\Debug\net8.0\SportsStore.Domain.pdb
+D:\0306231410\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\0306231410\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.AssemblyInfoInputs.cache
+D:\0306231410\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.AssemblyInfo.cs
+D:\0306231410\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.csproj.CoreCompileInputs.cache
+D:\0306231410\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.dll
+D:\0306231410\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\refint\SportsStore.Domain.dll
+D:\0306231410\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.pdb
+D:\0306231410\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\ref\SportsStore.Domain.dll
+E:\SportsStore\SportsStore\SportsStore.Domain\bin\Debug\net8.0\SportsStore.Domain.deps.json
+E:\SportsStore\SportsStore\SportsStore.Domain\bin\Debug\net8.0\SportsStore.Domain.dll
+E:\SportsStore\SportsStore\SportsStore.Domain\bin\Debug\net8.0\SportsStore.Domain.pdb
+E:\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.AssemblyInfoInputs.cache
+E:\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.AssemblyInfo.cs
+E:\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.csproj.CoreCompileInputs.cache
+E:\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.dll
+E:\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\refint\SportsStore.Domain.dll
+E:\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.pdb
+E:\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\ref\SportsStore.Domain.dll
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Domain\bin\Debug\net8.0\SportsStore.Domain.deps.json
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Domain\bin\Debug\net8.0\SportsStore.Domain.dll
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Domain\bin\Debug\net8.0\SportsStore.Domain.pdb
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.AssemblyInfoInputs.cache
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.AssemblyInfo.cs
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.csproj.CoreCompileInputs.cache
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.dll
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\refint\SportsStore.Domain.dll
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.pdb
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Domain\obj\Debug\net8.0\ref\SportsStore.Domain.dll
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.AssemblyInfoInputs.cache
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.AssemblyInfo.cs
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.csproj.CoreCompileInputs.cache
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.dll
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Domain\obj\Debug\net8.0\refint\SportsStore.Domain.dll
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Domain\obj\Debug\net8.0\SportsStore.Domain.pdb
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Domain\bin\Debug\net8.0\SportsStore.Domain.deps.json
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Domain\bin\Debug\net8.0\SportsStore.Domain.dll
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Domain\bin\Debug\net8.0\SportsStore.Domain.pdb
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Domain\obj\Debug\net8.0\ref\SportsStore.Domain.dll

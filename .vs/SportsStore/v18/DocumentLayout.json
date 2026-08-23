@@ -1,0 +1,275 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5286696E-47FE-4E3D-9FD9-DDA755696EDD}|SportsStore.Domain\\SportsStore.Domain.csproj|c:\\users\\sv\\downloads\\sportsstore\\sportsstore\\sportsstore.domain\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5286696E-47FE-4E3D-9FD9-DDA755696EDD}|SportsStore.Domain\\SportsStore.Domain.csproj|solutionrelative:sportsstore.domain\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5286696E-47FE-4E3D-9FD9-DDA755696EDD}|SportsStore.Domain\\SportsStore.Domain.csproj|c:\\users\\sv\\downloads\\sportsstore\\sportsstore\\sportsstore.domain\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5286696E-47FE-4E3D-9FD9-DDA755696EDD}|SportsStore.Domain\\SportsStore.Domain.csproj|solutionrelative:sportsstore.domain\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23870E6D-6AC7-4E39-8D53-49B770ABE787}|SportsStore.WebUI\\SportsStore.WebUI.csproj|c:\\users\\sv\\downloads\\sportsstore\\sportsstore\\sportsstore.webui\\models\\paginginfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23870E6D-6AC7-4E39-8D53-49B770ABE787}|SportsStore.WebUI\\SportsStore.WebUI.csproj|solutionrelative:sportsstore.webui\\models\\paginginfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23870E6D-6AC7-4E39-8D53-49B770ABE787}|SportsStore.WebUI\\SportsStore.WebUI.csproj|c:\\users\\sv\\downloads\\sportsstore\\sportsstore\\sportsstore.webui\\models\\productslistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23870E6D-6AC7-4E39-8D53-49B770ABE787}|SportsStore.WebUI\\SportsStore.WebUI.csproj|solutionrelative:sportsstore.webui\\models\\productslistviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1B2B6D0-0857-4185-BF26-3FEAE41F1B54}|SportsStore.Infrastructure\\SportsStore.Infrastructure.csproj|c:\\users\\sv\\downloads\\sportsstore\\sportsstore\\sportsstore.infrastructure\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1B2B6D0-0857-4185-BF26-3FEAE41F1B54}|SportsStore.Infrastructure\\SportsStore.Infrastructure.csproj|solutionrelative:sportsstore.infrastructure\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1B2B6D0-0857-4185-BF26-3FEAE41F1B54}|SportsStore.Infrastructure\\SportsStore.Infrastructure.csproj|c:\\users\\sv\\downloads\\sportsstore\\sportsstore\\sportsstore.infrastructure\\fakeproductrepository.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1B2B6D0-0857-4185-BF26-3FEAE41F1B54}|SportsStore.Infrastructure\\SportsStore.Infrastructure.csproj|solutionrelative:sportsstore.infrastructure\\fakeproductrepository.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1B2B6D0-0857-4185-BF26-3FEAE41F1B54}|SportsStore.Infrastructure\\SportsStore.Infrastructure.csproj|c:\\users\\sv\\downloads\\sportsstore\\sportsstore\\sportsstore.infrastructure\\efproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1B2B6D0-0857-4185-BF26-3FEAE41F1B54}|SportsStore.Infrastructure\\SportsStore.Infrastructure.csproj|solutionrelative:sportsstore.infrastructure\\efproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23870E6D-6AC7-4E39-8D53-49B770ABE787}|SportsStore.WebUI\\SportsStore.WebUI.csproj|c:\\users\\sv\\downloads\\sportsstore\\sportsstore\\sportsstore.webui\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{23870E6D-6AC7-4E39-8D53-49B770ABE787}|SportsStore.WebUI\\SportsStore.WebUI.csproj|solutionrelative:sportsstore.webui\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23870E6D-6AC7-4E39-8D53-49B770ABE787}|SportsStore.WebUI\\SportsStore.WebUI.csproj|c:\\users\\sv\\downloads\\sportsstore\\sportsstore\\sportsstore.webui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23870E6D-6AC7-4E39-8D53-49B770ABE787}|SportsStore.WebUI\\SportsStore.WebUI.csproj|solutionrelative:sportsstore.webui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1B2B6D0-0857-4185-BF26-3FEAE41F1B54}|SportsStore.Infrastructure\\SportsStore.Infrastructure.csproj|c:\\users\\sv\\downloads\\sportsstore\\sportsstore\\sportsstore.infrastructure\\sportsstore.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B1B2B6D0-0857-4185-BF26-3FEAE41F1B54}|SportsStore.Infrastructure\\SportsStore.Infrastructure.csproj|solutionrelative:sportsstore.infrastructure\\sportsstore.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23870E6D-6AC7-4E39-8D53-49B770ABE787}|SportsStore.WebUI\\SportsStore.WebUI.csproj|c:\\users\\sv\\downloads\\sportsstore\\sportsstore\\sportsstore.webui\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23870E6D-6AC7-4E39-8D53-49B770ABE787}|SportsStore.WebUI\\SportsStore.WebUI.csproj|solutionrelative:sportsstore.webui\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23870E6D-6AC7-4E39-8D53-49B770ABE787}|SportsStore.WebUI\\SportsStore.WebUI.csproj|c:\\users\\sv\\downloads\\sportsstore\\sportsstore\\sportsstore.webui\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{23870E6D-6AC7-4E39-8D53-49B770ABE787}|SportsStore.WebUI\\SportsStore.WebUI.csproj|solutionrelative:sportsstore.webui\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23870E6D-6AC7-4E39-8D53-49B770ABE787}|SportsStore.WebUI\\SportsStore.WebUI.csproj|c:\\users\\sv\\downloads\\sportsstore\\sportsstore\\sportsstore.webui\\views\\shared\\components\\navigationmenu\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{23870E6D-6AC7-4E39-8D53-49B770ABE787}|SportsStore.WebUI\\SportsStore.WebUI.csproj|solutionrelative:sportsstore.webui\\views\\shared\\components\\navigationmenu\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23870E6D-6AC7-4E39-8D53-49B770ABE787}|SportsStore.WebUI\\SportsStore.WebUI.csproj|c:\\users\\sv\\downloads\\sportsstore\\sportsstore\\sportsstore.webui\\components\\navigationmenuviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23870E6D-6AC7-4E39-8D53-49B770ABE787}|SportsStore.WebUI\\SportsStore.WebUI.csproj|solutionrelative:sportsstore.webui\\components\\navigationmenuviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23870E6D-6AC7-4E39-8D53-49B770ABE787}|SportsStore.WebUI\\SportsStore.WebUI.csproj|c:\\users\\sv\\downloads\\sportsstore\\sportsstore\\sportsstore.webui\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{23870E6D-6AC7-4E39-8D53-49B770ABE787}|SportsStore.WebUI\\SportsStore.WebUI.csproj|solutionrelative:sportsstore.webui\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductsListViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.WebUI\\Models\\ProductsListViewModel.cs",
+              "RelativeDocumentMoniker": "SportsStore.WebUI\\Models\\ProductsListViewModel.cs",
+              "ToolTip": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.WebUI\\Models\\ProductsListViewModel.cs",
+              "RelativeToolTip": "SportsStore.WebUI\\Models\\ProductsListViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T03:59:25.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PagingInfo.cs",
+              "DocumentMoniker": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.WebUI\\Models\\PagingInfo.cs",
+              "RelativeDocumentMoniker": "SportsStore.WebUI\\Models\\PagingInfo.cs",
+              "ToolTip": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.WebUI\\Models\\PagingInfo.cs",
+              "RelativeToolTip": "SportsStore.WebUI\\Models\\PagingInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T03:57:20.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.Domain\\Product.cs",
+              "RelativeDocumentMoniker": "SportsStore.Domain\\Product.cs",
+              "ToolTip": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.Domain\\Product.cs",
+              "RelativeToolTip": "SportsStore.Domain\\Product.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAiwA8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T02:51:44.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.Domain\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "SportsStore.Domain\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.Domain\\IProductRepository.cs",
+              "RelativeToolTip": "SportsStore.Domain\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T02:54:22.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.Infrastructure\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "SportsStore.Infrastructure\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.Infrastructure\\ApplicationDbContext.cs",
+              "RelativeToolTip": "SportsStore.Infrastructure\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwBIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T03:37:13.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FakeProductRepository.cs.cs",
+              "DocumentMoniker": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.Infrastructure\\FakeProductRepository.cs.cs",
+              "RelativeDocumentMoniker": "SportsStore.Infrastructure\\FakeProductRepository.cs.cs",
+              "ToolTip": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.Infrastructure\\FakeProductRepository.cs.cs",
+              "RelativeToolTip": "SportsStore.Infrastructure\\FakeProductRepository.cs.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBAAAAB1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T02:55:21.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EFProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.Infrastructure\\EFProductRepository.cs",
+              "RelativeDocumentMoniker": "SportsStore.Infrastructure\\EFProductRepository.cs",
+              "ToolTip": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.Infrastructure\\EFProductRepository.cs",
+              "RelativeToolTip": "SportsStore.Infrastructure\\EFProductRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-13T03:43:20.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.WebUI\\appsettings.json",
+              "RelativeDocumentMoniker": "SportsStore.WebUI\\appsettings.json",
+              "ToolTip": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.WebUI\\appsettings.json",
+              "RelativeToolTip": "SportsStore.WebUI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAB/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-13T03:50:23.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SportsStore.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.Infrastructure\\SportsStore.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "SportsStore.Infrastructure\\SportsStore.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.Infrastructure\\SportsStore.Infrastructure.csproj",
+              "RelativeToolTip": "SportsStore.Infrastructure\\SportsStore.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-13T03:34:05.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.WebUI\\Program.cs",
+              "RelativeDocumentMoniker": "SportsStore.WebUI\\Program.cs",
+              "ToolTip": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.WebUI\\Program.cs",
+              "RelativeToolTip": "SportsStore.WebUI\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T03:04:09.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.WebUI\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SportsStore.WebUI\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.WebUI\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SportsStore.WebUI\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-06T03:09:10.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.WebUI\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "SportsStore.WebUI\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.WebUI\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "SportsStore.WebUI\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T03:05:40.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.WebUI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SportsStore.WebUI\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.WebUI\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SportsStore.WebUI\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBZwBYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-06T03:20:24.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NavigationMenuViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.WebUI\\Components\\NavigationMenuViewComponent.cs",
+              "RelativeDocumentMoniker": "SportsStore.WebUI\\Components\\NavigationMenuViewComponent.cs",
+              "ToolTip": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.WebUI\\Components\\NavigationMenuViewComponent.cs",
+              "RelativeToolTip": "SportsStore.WebUI\\Components\\NavigationMenuViewComponent.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T03:38:48.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.WebUI\\Views\\Shared\\Components\\NavigationMenu\\Default.cshtml",
+              "RelativeDocumentMoniker": "SportsStore.WebUI\\Views\\Shared\\Components\\NavigationMenu\\Default.cshtml",
+              "ToolTip": "C:\\Users\\SV\\Downloads\\SportsStore\\SportsStore\\SportsStore.WebUI\\Views\\Shared\\Components\\NavigationMenu\\Default.cshtml",
+              "RelativeToolTip": "SportsStore.WebUI\\Views\\Shared\\Components\\NavigationMenu\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-06T03:46:12.887Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

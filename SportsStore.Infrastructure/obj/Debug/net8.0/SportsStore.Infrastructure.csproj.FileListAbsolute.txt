@@ -1,0 +1,64 @@
+D:\0306231410\SportsStore\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Infrastructure.deps.json
+D:\0306231410\SportsStore\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Infrastructure.dll
+D:\0306231410\SportsStore\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Infrastructure.pdb
+D:\0306231410\SportsStore\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Domain.dll
+D:\0306231410\SportsStore\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Domain.pdb
+D:\0306231410\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.csproj.AssemblyReference.cache
+D:\0306231410\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\0306231410\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.AssemblyInfoInputs.cache
+D:\0306231410\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.AssemblyInfo.cs
+D:\0306231410\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.csproj.CoreCompileInputs.cache
+D:\0306231410\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsSt.23F7FD65.Up2Date
+D:\0306231410\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.dll
+D:\0306231410\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\refint\SportsStore.Infrastructure.dll
+D:\0306231410\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.pdb
+D:\0306231410\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\ref\SportsStore.Infrastructure.dll
+E:\SportsStore\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Infrastructure.deps.json
+E:\SportsStore\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Infrastructure.dll
+E:\SportsStore\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Infrastructure.pdb
+E:\SportsStore\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Domain.dll
+E:\SportsStore\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Domain.pdb
+E:\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.csproj.AssemblyReference.cache
+E:\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.AssemblyInfoInputs.cache
+E:\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.AssemblyInfo.cs
+E:\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.csproj.CoreCompileInputs.cache
+E:\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsSt.23F7FD65.Up2Date
+E:\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.dll
+E:\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\refint\SportsStore.Infrastructure.dll
+E:\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.pdb
+E:\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\ref\SportsStore.Infrastructure.dll
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Infrastructure.deps.json
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Infrastructure.runtimeconfig.json
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Infrastructure.dll
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Infrastructure.pdb
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Domain.dll
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Domain.pdb
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.AssemblyInfo.cs
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsSt.23F7FD65.Up2Date
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.dll
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\refint\SportsStore.Infrastructure.dll
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.pdb
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.genruntimeconfig.cache
+C:\Users\SV\Downloads\SportsStore\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\ref\SportsStore.Infrastructure.dll
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Infrastructure.deps.json
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Infrastructure.runtimeconfig.json
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Infrastructure.dll
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Infrastructure.pdb
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Domain.dll
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Infrastructure\bin\Debug\net8.0\SportsStore.Domain.pdb
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.AssemblyInfo.cs
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsSt.23F7FD65.Up2Date
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.dll
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\refint\SportsStore.Infrastructure.dll
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.pdb
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\SportsStore.Infrastructure.genruntimeconfig.cache
+C:\Users\nguye\Downloads\SportsStore (2)\SportsStore\SportsStore.Infrastructure\obj\Debug\net8.0\ref\SportsStore.Infrastructure.dll
